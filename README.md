@@ -1,5 +1,8 @@
 # 长沙理工大学实验报告收纳
 
+[![Downloads](https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Lab-Reports/total?label=Downloads&style=flat-square&color=blue)](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases)
+[![Stars](https://img.shields.io/github/stars/liujnm388-kaoyan/CSUST-Lab-Reports?label=Stars&style=flat-square&color=orange)](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/stargazers)
+
 > 收录长沙理工大学各课程的实验报告扫描件与文档，供同学们参考学习。
 > 报告版权归原作者所有，请仅用于学习参考。
 
@@ -66,14 +69,14 @@
 
 | 文档 | 内容 | 链接 |
 |---|---|---|
-| 大学物理练习册 | 力学、热学、电磁学、振动与波、波动光学、近代物理学平时练习、综合测试与解答（170 页 PDF） | [进入](./大学物理/大学物理练习册.pdf) |
+| 大学物理练习册 | 力学、热学、电磁学、振动与波、波动光学、近代物理学平时练习、综合测试与解答（170 页 PDF，走 Releases 下载） | [前往 Release 下载](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases/tag/workbooks-v1.0) |
 
 ### [线性代数](./线性代数/)
 
 | 文档 | 内容 | 链接 |
 |---|---|---|
-| 新版本部线性代数练习册 | 第一至七章练习、阶段自测题与两套模拟试题（66 页 PDF） | [进入](./线性代数/新版本部线性代数练习册.pdf) |
-| 新版本部线性代数练习册详细答案 | 配套练习 1.1 至 7.3 与两套模拟试题详细解答（38 页 PDF） | [进入](./线性代数/新版本部线性代数练习册详细答案.pdf) |
+| 新版本部线性代数练习册 | 第一至七章练习、阶段自测题与两套模拟试题（66 页 PDF，走 Releases 下载） | [前往 Release 下载](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases/tag/workbooks-v1.0) |
+| 新版本部线性代数练习册详细答案 | 配套练习 1.1 至 7.3 与两套模拟试题详细解答（38 页 PDF，走 Releases 下载） | [前往 Release 下载](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases/tag/workbooks-v1.0) |
 
 > 标有"全册"的目录指同一本报告册的连续扫描，每张图片是摊开的两页，按拍摄顺序编号；页码以册子印刷页码为准。
 
