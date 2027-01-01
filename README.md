@@ -69,7 +69,7 @@
 
 | 文档 | 内容 | 链接 |
 |---|---|---|
-| 大学物理练习册 | 力学、热学、电磁学、振动与波、波动光学、近代物理学平时练习、综合测试与解答（170 页 PDF，走 Releases 下载） | [前往 Release 下载](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases/tag/workbooks-v1.0) |
+| 大学物理练习册 | 力学、热学、电磁学、振动与波、光学、近代物理学平时练习、综合测试与解答（170 页 PDF，走 Releases 下载） | [前往 Release 下载](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases/tag/workbooks-v1.0) |
 
 ### [线性代数](./线性代数/)
 
