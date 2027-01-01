@@ -1,8 +1,5 @@
 # 长沙理工大学实验报告收纳
 
-[![Downloads](https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Lab-Reports/total?label=Downloads&style=flat-square&color=blue)](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases)
-[![Stars](https://img.shields.io/github/stars/liujnm388-kaoyan/CSUST-Lab-Reports?label=Stars&style=flat-square&color=orange)](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/stargazers)
-
 > 收录长沙理工大学各课程的实验报告扫描件与文档，供同学们参考学习。
 > 报告版权归原作者所有，请仅用于学习参考。
 

@@ -1,7 +1,5 @@
 # 大学物理练习册
 
-[![Downloads](https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Lab-Reports/workbooks-v1.0/CSUST-Physics-Workbook-v1.0.zip?label=Downloads&style=flat-square&color=blue)](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases/tag/workbooks-v1.0)
-
 本目录资料已统一打包发布至 GitHub Releases，请前往下方链接下载完整 PDF：
 
 - 下载入口：[GitHub Releases · workbooks-v1.0](https://github.com/liujnm388-kaoyan/CSUST-Lab-Reports/releases/tag/workbooks-v1.0)
